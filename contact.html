@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Brew Haven Coffee</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<header>
+
+    <nav class="navbar">
+
+        <div class="logo">
+            <i class="fa-solid fa-mug-hot"></i>
+            Brew Haven
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+
+    </nav>
+
+</header>
+
+<!-- ================= PAGE HEADER ================= -->
+
+<section class="page-banner">
+
+    <h1>Contact Us</h1>
+
+    <p>We'd love to hear from you. Send us your message.</p>
+
+</section>
+
+<!-- ================= CONTACT SECTION ================= -->
+
+<section class="contact-section">
+
+    <!-- Contact Form -->
+
+    <div class="contact-form">
+
+        <h2>Send a Message</h2>
+
+        <form name="contactForm" onsubmit="return validateForm()">
+
+            <input
+                type="text"
+                name="name"
+                placeholder="Enter Your Name">
+
+            <input
+                type="email"
+                name="email"
+                placeholder="Enter Your Email">
+
+            <textarea
+                name="message"
+                rows="6"
+                placeholder="Write Your Message"></textarea>
+
+            <button type="submit" class="btn">
+                Send Message
+            </button>
+
+        </form>
+
+    </div>
+
+    <!-- Contact Information -->
+
+    <div class="contact-info">
+
+        <h2>Get In Touch</h2>
+
+        <div class="info-box">
+
+            <i class="fa-solid fa-location-dot"></i>
+
+            <div>
+                <h4>Address</h4>
+                <p>123 Coffee Street, New Delhi, India</p>
+            </div>
+
+        </div>
+
+        <div class="info-box">
+
+            <i class="fa-solid fa-phone"></i>
+
+            <div>
+                <h4>Phone</h4>
+                <p>+91 98765 43210</p>
+            </div>
+
+        </div>
+
+        <div class="info-box">
+
+            <i class="fa-solid fa-envelope"></i>
+
+            <div>
+                <h4>Email</h4>
+                <p>info@brewhaven.com</p>
+            </div>
+
+        </div>
+
+        <div class="info-box">
+
+            <i class="fa-solid fa-clock"></i>
+
+            <div>
+                <h4>Opening Hours</h4>
+                <p>Mon - Sun : 8:00 AM - 10:00 PM</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= MAP ================= -->
+
+<section class="map">
+
+    <iframe
+        src="https://www.google.com/maps?q=New+Delhi&output=embed"
+        width="100%"
+        height="400"
+        style="border:0;"
+        loading="lazy">
+    </iframe>
+
+</section>
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <h3>Brew Haven Coffee</h3>
+
+    <p>Fresh Coffee • Great Taste • Happy Moments</p>
+
+    <div class="social">
+
+        <i class="fab fa-facebook"></i>
+        <i class="fab fa-instagram"></i>
+        <i class="fab fa-twitter"></i>
+        <i class="fab fa-linkedin"></i>
+
+    </div>
+
+    <p class="copy">
+        © 2026 Brew Haven Coffee. All Rights Reserved.
+    </p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
