@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Submissions</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<h1 style="text-align:center;margin-top:30px;">
+Contact Form Submissions
+</h1>
+
+<div id="list"></div>
+
+<script>
+
+const contacts = JSON.parse(localStorage.getItem("contacts")) || [];
+
+const list = document.getElementById("list");
+
+if (contacts.length === 0) {
+
+    list.innerHTML = "<h2 style='text-align:center;'>No Data Found</h2>";
+
+} else {
+
+    contacts.forEach(contact => {
+
+        list.innerHTML += `
+
+        <div class="submission-card">
+
+            <h3>${contact.name}</h3>
+
+            <p><strong>Email:</strong> ${contact.email}</p>
+
+            <p><strong>Message:</strong> ${contact.message}</p>
+
+        </div>
+
+        `;
+
+    });
+
+}
+
+</script>
+
+</body>
+</html>
