@@ -1,32 +1,48 @@
-function validateForm() {
+// ================= CONTACT FORM =================
 
-    let name = document.forms["contactForm"]["name"].value.trim();
-    let email = document.forms["contactForm"]["email"].value.trim();
-    let message = document.forms["contactForm"]["message"].value.trim();
+const form = document.getElementById("contactForm");
 
-    if (name === "") {
-        alert("Please enter your name.");
-        return false;
-    }
+if (form) {
 
-    if (email === "") {
-        alert("Please enter your email.");
-        return false;
-    }
+    form.addEventListener("submit", function (e) {
 
-    let emailPattern = /^[^ ]+@[^ ]+\.[a-z]{2,3}$/;
+        e.preventDefault();
 
-    if (!email.match(emailPattern)) {
-        alert("Please enter a valid email address.");
-        return false;
-    }
+        const name = document.getElementById("name").value.trim();
+        const email = document.getElementById("email").value.trim();
+        const message = document.getElementById("message").value.trim();
 
-    if (message === "") {
-        alert("Please enter your message.");
-        return false;
-    }
+        // Validation
+        if (name === "" || email === "" || message === "") {
+            alert("Please fill all fields.");
+            return;
+        }
 
-    alert("Message sent successfully!");
+        // Email Validation
+        const emailPattern = /^[^ ]+@[^ ]+\.[a-z]{2,3}$/;
 
-    return true;
+        if (!email.match(emailPattern)) {
+            alert("Please enter a valid email.");
+            return;
+        }
+
+        // Get Existing Data
+        let contacts = JSON.parse(localStorage.getItem("contacts")) || [];
+
+        // Add New Data
+        contacts.push({
+            name: name,
+            email: email,
+            message: message
+        });
+
+        // Save in LocalStorage
+        localStorage.setItem("contacts", JSON.stringify(contacts));
+
+        alert("Message Sent Successfully!");
+
+        form.reset();
+
+    });
+
 }
